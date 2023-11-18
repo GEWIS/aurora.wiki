@@ -1,0 +1,1 @@
+Modes are a way of grouping the handlers and different `SubscribeEntities` together to implement macro behaviour. Modes have to be explicitly enabled over HTTP with some parameters related to that mode, but at least the corresponding `SubscribeEntities`.
