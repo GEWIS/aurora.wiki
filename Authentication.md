@@ -1,4 +1,4 @@
-Authentication is done via (OpenID Connect)[https://openid.net/developers/how-connect-works/]. In principle, this means it can be coupled to any identity provider that supports this. Currently, Keycloak and Entra ID are both supported. Aurora does not create or save users, and does all the authentication and permissions via OIDC. This means that the OIDC provider must provide the ability to add roles to the id token, which is not in the OIDC standard, but still supported by various providers.
+Authentication is done via [OpenID Connect](https://openid.net/developers/how-connect-works/). In principle, this means it can be coupled to any identity provider that supports this. Currently, Keycloak and Entra ID are both supported. Aurora does not create or save users, and does all the authentication and permissions via OIDC. This means that the OIDC provider must provide the ability to add roles to the id token, which is not in the OIDC standard, but still supported by various providers.
 
 ## Claims
 ### User claims
