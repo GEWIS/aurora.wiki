@@ -16,7 +16,10 @@ From creating these you get a client secret and a client id, which can be filled
 
 The `OIDC_REDIRECT_URI` can be set to the host name of the Aurora server + `/auth/callback`. For example `https://aurora.gewis.nl/auth/callback`, or `http://localhost:8080/auth/callback` when testing locally. 
 
-The `OIDC_CONFIG` can be set to the `.well-known/openid-configuration` URL. More information for [Keycloak](https://www.keycloak.org/docs/latest/server_admin/index.html#_identity_broker_oidc) or [entra id](https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri).
+The `OIDC_CONFIG` can be set to the `.well-known/openid-configuration` URL. More information for [Keycloak](https://www.keycloak.org/docs/latest/server_admin/index.html#_identity_broker_oidc) or [Entra id](https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri).
 
 ### Step 3. Setting up the roles
 Next the roles need to be put into the id token, for Entra id this can be done via [app roles](https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-app-roles-in-apps), for Keycloak this can be done with [roles, and role scope mappings](https://www.keycloak.org/docs/latest/server_admin/#assigning-permissions-using-roles-and-groups). Make sure the token claim name of the role mapper is `resource_access.${client_id}.roles`, which should be the default.
+
+### Step 4. Link the roles to Aurora roles
+In in the environment variables, the role names from Entra id or Keycloak can be coupled to the corresponding Aurora roles.
