@@ -30,7 +30,7 @@ In in the environment variables, the role names from Entra id or Keycloak can be
 OIDC_PROVIDER=KEYCLOAK
 OIDC_CONFIG=https://auth.gewis.nl/realms/GEWISWG/.well-known/openid-configuration/
 OIDC_CLIENT_ID=narrowcasting-test
-OIDC_CLIENT_SECRET=hsaXXXXXXXXXXXXXXXXXXXXXXXXXXXg
+OIDC_CLIENT_SECRET=XXXXXXXXXXXXXXXXXXXXXXXXXXX
 OIDC_REDIRECT_URI=http://localhost:8080/auth/callback
 
 ROLE_ADMIN="PRIV - Narrowcasting Test Admin"
@@ -45,7 +45,7 @@ ROLE_AVICO="PRIV - Narrowcasting Prod AViCo"
 OIDC_PROVIDER=ENTRA_ID
 OIDC_CONFIG=https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration
 OIDC_CLIENT_ID=11111111-1111-1111-1111-1111111111111
-OIDC_CLIENT_SECRET=hsaXXXXXXXXXXXXXXXXXXXXXXXXXXXg
+OIDC_CLIENT_SECRET=XXXXXXXXXXXXXXXXXXXXXXXXXXX
 OIDC_REDIRECT_URI=http://localhost:8080/auth/callback
 
 ROLE_ADMIN="Aurora.Admin.All"
