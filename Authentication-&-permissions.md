@@ -24,5 +24,36 @@ Next the roles need to be put into the id token, for Entra id this can be done v
 ### Step 4. Link the roles to Aurora roles
 In in the environment variables, the role names from Entra id or Keycloak can be coupled to the corresponding Aurora roles. A user needs at least 1 role, otherwise they are not allowed to log in.
 
+### Final examples:
+##### Keycloak
+```env
+OIDC_PROVIDER=KEYCLOAK
+OIDC_CONFIG=https://auth.gewis.nl/realms/GEWISWG/.well-known/openid-configuration/
+OIDC_CLIENT_ID=narrowcasting-test
+OIDC_CLIENT_SECRET=hsaXXXXXXXXXXXXXXXXXXXXXXXXXXXg
+OIDC_REDIRECT_URI=http://localhost:8080/auth/callback
+
+ROLE_ADMIN="PRIV - Narrowcasting Test Admin"
+ROLE_BOARD="PRIV - Narrowcasting Prod Board"
+ROLE_KEY_HOLDER="PRIV - Narrowcasting Prod KeyHolder"
+ROLE_BAC="PRIV - Narrowcasting Prod BAC"
+ROLE_AVICO="PRIV - Narrowcasting Prod AViCo"
+```
+
+##### Entra ID
+```env
+OIDC_PROVIDER=ENTRA_ID
+OIDC_CONFIG=https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration
+OIDC_CLIENT_ID=11111111-1111-1111-1111-1111111111111
+OIDC_CLIENT_SECRET=hsaXXXXXXXXXXXXXXXXXXXXXXXXXXXg
+OIDC_REDIRECT_URI=http://localhost:8080/auth/callback
+
+ROLE_ADMIN="Aurora.Admin.All"
+ROLE_BOARD="Aurora.Board.All"
+ROLE_KEY_HOLDER="Aurora.Keyholder.All"
+ROLE_BAC="PRIV - Aurora.Bac.All"
+ROLE_AVICO="PRIV - Aurora.Avico.All"
+```
+
 ## Aurora roles
 #! TODO
