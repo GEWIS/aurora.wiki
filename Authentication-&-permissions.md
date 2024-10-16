@@ -23,3 +23,6 @@ Next the roles need to be put into the id token, for Entra id this can be done v
 
 ### Step 4. Link the roles to Aurora roles
 In in the environment variables, the role names from Entra id or Keycloak can be coupled to the corresponding Aurora roles.
+
+## Aurora roles
+#! TODO
