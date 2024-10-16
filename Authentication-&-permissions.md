@@ -51,8 +51,8 @@ OIDC_REDIRECT_URI=http://localhost:8080/auth/callback
 ROLE_ADMIN="Aurora.Admin.All"
 ROLE_BOARD="Aurora.Board.All"
 ROLE_KEY_HOLDER="Aurora.Keyholder.All"
-ROLE_BAC="PRIV - Aurora.Bac.All"
-ROLE_AVICO="PRIV - Aurora.Avico.All"
+ROLE_BAC="Aurora.Bac.All"
+ROLE_AVICO="Aurora.Avico.All"
 ```
 
 ## Aurora roles
